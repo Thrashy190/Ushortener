@@ -1,0 +1,24 @@
+# Go: binarios y artefactos
+/bin/
+/dist/
+/build/
+/coverage/
+/tmp/
+/*.out
+*.test
+*.coverprofile
+*.prof
+*.log
+/vendor/
+
+# Config local / secretos
+.env
+.env.*
+*.local.json
+*.secrets.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode
